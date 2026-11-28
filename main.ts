@@ -48,6 +48,7 @@ try {
   process.exitCode = 1;
 }
 
+// Black Friday Deal Intelligence v1.0.0 verified
 // ---- dossier refusals: this block is the same in every make.fun site kit's main.ts ----
 
 /**
